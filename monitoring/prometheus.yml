@@ -1,0 +1,11 @@
+# A scrape configuration containing exactly one endpoint to scrape:
+# Here it's Prometheus itself and our local Node Exporter.
+scrape_configs:
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  # We added this block to connect the sensor
+  - job_name: "node"
+    static_configs:
+      - targets: ["localhost:9100"]

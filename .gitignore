@@ -1,0 +1,11 @@
+# Security
+key.json
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# OS Files
+.DS_Store
